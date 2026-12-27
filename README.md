@@ -64,3 +64,4 @@ Route the rear cables before mounting the motherboard and do not tighten the str
 Sandra Platinum 32 is a product name used here as a reference for case form factor and cable management guidance. Actual case features, dimensions, and vendor specifications may vary by revision; consult the manufacturer for current details.
 
 <!-- m:d5a2ea73e2 -->
+
